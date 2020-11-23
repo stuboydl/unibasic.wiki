@@ -8,7 +8,7 @@ As far a source control - using git is simple and effective.
 An example program is in resources/GET.DICTS:
 * selects all dictionaries, compares each dictionary against a copy stored in the type 19 file, if it's changed it writes the the dictionary to the git tracked folder. Git then manages the changes to this file. Does the same for VOC entries. You could also use a trigger to write a change anytime a dictionary or VOC is updated.
 
-- ### NB **be aware** 
+- ### NB **be aware** Windows only gotchas
      U2 doesn't play well with some Windows names restrictions/conventions when moving from hashed file to OS folder (type 19).
 
      eg "myitem." will have the trailing dot stripped when writing to windows, wheras "myItem*" will be converted to "myItem%A", for example.
